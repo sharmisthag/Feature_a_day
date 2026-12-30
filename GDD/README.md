@@ -15,3 +15,7 @@ During a busy sale, a shopper clicks **Buy** and never gets confirmation. Suppor
 These were three separate tests on one LiveLabs VM. The next step is to run one linked order through all three stages and reconcile it under realistic sale traffic.
 
 [Runbook with commands and screenshots](RUNBOOK.md) · [Five-minute demo script](demo-script.md)
+
+**Disclaimer**
+
+This article is for educational purposes only. The exercises ran in a temporary Oracle LiveLabs sandbox using synthetic data and simulated payment and fulfillment systems. Do not use these results for performance benchmarking, capacity planning, or production readiness decisions. The commands are intended for a disposable lab environment and should never be run against production systems.
