@@ -88,6 +88,6 @@ curl -fsS -o /dev/null -w 'Customers HTTP %{http_code}\n' http://localhost:8080/
 
 Use the same run ID. Save the case log and cleanup result. Verify that all expected containers are running, every RU has its healthy members, the read-write service is ready, and the demo returns HTTP 200. If a runner is interrupted with a shard still stopped, identify the exact test shard using `sudo podman ps -a` and the case log. Restart that shard with `sudo podman start <test-shard>` after replacing the placeholder. Check health before attempting another change. If a workflow promotion was interrupted, consult the bundle README to restore the recorded original leader once the members are healthy.
 
-## What a production pilot must prove
+## Disclaimer
 
-Create one linked synthetic order with stable order, payment, reservation, and fulfillment IDs. Exercise loss of the client response, loss of one serving database, and worker restart at different points in the same order. Reconcile the payment, stock, and fulfillment records together. Then repeat with representative sale traffic, independently placed replicas, and the intended external integrations. Compare against the retailer's current highly available design using customer-visible delay, missing acknowledged orders, duplicate actions, and operator intervention.
+This article is for educational purposes only. The exercises ran in a temporary Oracle LiveLabs sandbox using synthetic data and simulated payment and fulfillment systems. Do not use these results for performance benchmarking, capacity planning, or production readiness decisions. The commands are intended for a disposable lab environment and should never be run against production systems.
