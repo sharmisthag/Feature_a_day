@@ -15,4 +15,6 @@
 | **3:55–4:35** | Point to the results table in the [runbook](RUNBOOK.md#what-the-three-tests-showed). | “Oracle GDD helps keep the data available after a shard failure. The application still needs stable IDs, stock rules, and checkpoints so a retry does not create more work. These tests demonstrate those controls on a single VM. They provide three pieces of evidence for a pilot.” |
 | **4:35–5:00** | Runbook section on the production pilot. | “The next test is one linked order through the real checkout and warehouse integrations. Run it under sale traffic with databases on separate infrastructure. We can then compare delays, lost orders, duplicates, and IT intervention with the current design. The runbook has the commands and evidence if you want to reproduce any of today’s three checks.” |
 
-**If the evidence is hard to read:** Zoom into the exact pass marker or reconciliation line. If the live sandbox is unavailable, use the screenshots and describe them as recorded results. If a new replay fails, show its failure separately and keep the recorded outcome labeled with its run context.
+****Disclaimer**
+
+This article is for educational purposes only. The exercises ran in a temporary Oracle LiveLabs sandbox using synthetic data and simulated payment and fulfillment systems. Do not use these results for performance benchmarking, capacity planning, or production readiness decisions. The commands are intended for a disposable lab environment and should never be run against production systems.
